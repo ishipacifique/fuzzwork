@@ -7,3 +7,4 @@ function playerRankUp (points) {
     return false;
   }
 }
+playerRankUp(40)
